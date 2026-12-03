@@ -2,7 +2,7 @@
 #include <stddef.h>
 #include <stdint.h>
 #include <stdnoreturn.h>
-#include <limine.h>
+#include <limine.h> // Calls the liminie header file to call its functions
 
 // Set the base revision to 6, this is recommended as this is the latest base
 // revision described by the Limine boot protocol specification. See
